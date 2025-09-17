@@ -15,24 +15,24 @@ public class WebSteps {
     };
 
      @Step("Поиск репозитория {repo}")
-    public void searchRepository(String repo){
+    public void SearchRepository(String repo){
          $(".header-search-button").click();
          $("#query-builder-test").sendKeys(repo);
          $("#query-builder-test").submit();
     };
 
      @Step("Клик по ссылке найденного репозитория {repo}")
-    public void clickOnRepositoryLink(String repo){
+    public void ClickOnRepositoryLink(String repo){
          $(linkText(repo)).click();
     };
 
     @Step("Переход во вкладку issue")
-        public void openIssueTab(){
+        public void OpenIssueTab(){
         $("#issues-tab").click();
     };
 
       @Step("Проверка наличие issue c номером {issue}")
-        public void checkIssue(int issue){
+        public void CheckIssue(int issue){
           $(withText("#" + issue)).should(exist);
 
       };

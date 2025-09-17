@@ -8,15 +8,15 @@ public class AllureTestWithWebSteps {
     private static final int issue = 1;
 
     @Test
-    public void annotatedStepsTest(){
+    public void AnnotatedStepsTest(){
         SelenideLogger.addListener("allure", new AllureSelenide());
         WebSteps steps = new WebSteps();
 
         steps.openMainPage();
-        steps.searchRepository(repo);
-        steps.clickOnRepositoryLink(repo);
-        steps.openIssueTab();
-        steps.checkIssue(issue);
+        steps.SearchRepository(repo);
+        steps.ClickOnRepositoryLink(repo);
+        steps.OpenIssueTab();
+        steps.CheckIssue(issue);
 
     }
 }
