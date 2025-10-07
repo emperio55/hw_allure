@@ -1,0 +1,16 @@
+{
+  "base": {
+    "project": "QA.guru project",
+    "environment": "qa.guru",
+    "comment": "comment here @ashvidkii",
+    "reportLink": "https://jenkins.autotests.cloud/job/atrunner_course/28/allure/",
+    "language": "en",
+    "allureFolder": "/var/folders/wm/9b638b953hdfkzn7tkvpkkj00000gn/T/8037023233821521974/allure-report",
+    "enableChart": true
+  },
+  "telegram": {
+    "token": "8400688999:AAFQC8CkxKl1hYMGimYzPjVC_KQuIeMNrcQ",
+    "chat": "227225022",
+    "replyTo": ""
+  }
+}
